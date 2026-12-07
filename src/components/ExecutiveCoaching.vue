@@ -2,14 +2,12 @@
   <div>
     <section class="hero section">
       <div class="container">
-        <p class="eyebrow">1:1 Coaching & Strategic Advisory</p>
-        <h1>Personalized work at<br>the moments that matter most.</h1>
+        <p class="eyebrow">1:1 Coaching &amp; Strategic Advisory</p>
+        <h1>1:1 executive coaching<br>and career strategy,<br>built around you.</h1>
         <p class="hero-subtext">
-          Kayla works with a deliberately small number of clients at a time.
-          This isn't a program with modules. It's a working relationship -
-          part coaching, part mentorship, part strategic advisory —
-          built around what you actually need.
+          Kayla works with a small number of clients at a time. There's no program with modules. It's a working relationship that mixes coaching, mentorship, and strategic advice, depending on what the moment calls for.
         </p>
+        <router-link to="/contact/" class="btn">Request an Intro Call</router-link>
       </div>
     </section>
 
@@ -17,17 +15,19 @@
       <div class="container">
         <h2>How it works</h2>
         <p>
-          Engagements are structured around the client, not a curriculum.
-          That means sessions are part strategy, part performance science,
-          part operational thinking; whatever the moment requires.
+          Each engagement is built around you, not a curriculum. Sessions mix strategy, performance science, and operational thinking, whatever the moment needs.
         </p>
         <p>
-          Kayla brings the same rigor to a career conversation that she
-          brings to organizational design: clear-eyed diagnosis, evidence-informed
-          approach, and a bias toward the moves that actually change outcomes.
+          Kayla brings the same approach to a career decision that she brings to organizational design: an honest diagnosis, an evidence-informed plan, and a focus on the moves that change outcomes.
         </p>
-        <p>Most clients begin working with Kayla over a defined engagement. Many continue into longer-term partnerships or ongoing advisory; with some maintaining an evergreen relationship and reconnecting as needed over time.</p>
-        <p>The relationship is designed to be flexible and responsive; a consistent, trusted resource as new challenges and decisions emerge.</p>
+        <p>Most clients start with a defined engagement. Many continue into longer-term partnerships or ongoing advisory, and some stay in touch for years and come back as new decisions come up.</p>
+
+        <h3>What to expect</h3>
+        <ol>
+          <li>You get in touch. We will reach out to schedule a call within 3 business days where it makes sense.</li>
+          <li>You and Kayla talk about where you are, where you want to be, and whether it's the right fit.</li>
+          <li>If you both want to work together, you agree on an engagement built around your goals.</li>
+        </ol>
 
         <div class="client-logos">
           <p class="client-logos-intro">Recent clients have come from organizations including:</p>
@@ -90,7 +90,7 @@
 
     <section class="focus-areas section">
       <div class="container">
-        <h2>Focus Areas</h2>
+        <h2>Focus areas</h2>
         <div class="focus-grid">
           <div class="focus-column">
             <ul>
@@ -104,7 +104,6 @@
           <div class="focus-column">
             <ul>
               <li>Performance optimization and sustainable output</li>
-          
               <li>Compensation strategy and negotiation</li>
               <li>Building influence and professional networks</li>
               <li>Long-term career architecture and legacy</li>
@@ -119,20 +118,12 @@
       <div class="container">
         <h2>Why performance science changes the conversation</h2>
         <p>
-          Most leadership coaching relies on frameworks that were built for
-          a different era of work and a narrower slice of the workforce.
-          They're not wrong, exactly — they're just incomplete.
+          Many leadership frameworks were built for a different era of work and a narrower slice of the workforce. They aren't wrong, just incomplete.
         </p>
         <p>
-          Kayla's approach is grounded in the current state of behavioral science
-          and neuroscience research: what the evidence actually says about
-          how leaders make decisions under cognitive load, how motivation
-          degrades and recovers, what separates high-performing teams from
-          averages ones at a biological and psychological level, and how
-          to create the conditions for consistent performance rather than
-          waiting for peak states.
+          Kayla grounds her work in current behavioral science and neuroscience: how leaders make decisions under cognitive load, how motivation drops and recovers, what separates high-performing teams from average ones, and how to create the conditions for steady performance instead of waiting for peak states.
         </p>
-        <p>This isn't jargon. It's practical. And it changes what you pay attention to, what you stop worrying about, and what interventions actually move the needle.</p>
+        <p>There's no jargon involved. In practice, it changes what you pay attention to, what you can stop worrying about, and which interventions are worth your time.</p>
       </div>
     </section>
 
@@ -140,25 +131,18 @@
       <div class="container">
         <div class="high-achieving-grid">
           <div class="high-achieving-image">
-            <img src="/images/EditorialShoot.JPG" alt="Kayla Vatalaro editorial shoot" />
+            <img src="/images/EditorialShoot.JPG" alt="Kayla Vatalaro, executive coach" loading="lazy" />
           </div>
           <div>
-            <h2>If you've been building<br>without the map — this is for you.</h2>
+            <h2>If you've been building<br>without a map, this is for you.</h2>
             <p>
-              There's a particular kind of exhaustion that comes from being
-              exceptional at your work inside an institution that wasn't
-              designed for you. You've navigated it. You've figured it out.
-              And you've likely done it with less margin for error, fewer
-              informal advocates, and a more complicated relationship with
-              visibility than your peers.
+              There's a particular kind of exhaustion that comes from being exceptional at your work inside an institution that wasn't designed for you. You've figured it out, probably with less room for error, fewer informal advocates, and a more complicated relationship with visibility than your peers.
             </p>
             <p>
-              Kayla spent a decade learning to navigate those same rooms.
-              She knows what it costs, and she knows what changes when someone
-              finally gives you the map.
+              Kayla spent a decade learning to navigate those same rooms. She knows what it costs, and she knows what changes when someone finally hands you the map.
             </p>
             <p>
-              This work is precise, strategic, and focused on results.
+              The work is precise, strategic, and focused on results.
             </p>
 
             <div class="callout">
@@ -166,7 +150,7 @@
                 "For me, this work is personal. I spent years learning to claim
                 a seat at the table. Now I help others build their own."
               </blockquote>
-              <cite>— Kayla Vatalaro, Interview with Education Magazine</cite>
+              <cite>&mdash; Kayla Vatalaro, Interview with Education Magazine</cite>
             </div>
           </div>
         </div>
@@ -178,11 +162,9 @@
         <div class="cta-content">
           <h2>Let's talk about what you're working on.</h2>
           <p>
-            If you're considering 1:1 work, start with a conversation.
-            No pressure, no pitch. Just an honest discussion about
-            where you are, where you want to be, and whether this is the right fit.
+            If you're considering 1:1 work, start with a conversation. No pressure and no pitch, just an honest discussion about where you are, where you want to be, and whether Kayla is the right fit.
           </p>
-          <router-link to="/contact" class="btn">Start a Conversation</router-link>
+          <router-link to="/contact/" class="btn">Start a Conversation</router-link>
         </div>
       </div>
     </section>
@@ -190,12 +172,19 @@
 </template>
 
 <script setup>
+import { usePageHead } from '@/seo.js';
+
+usePageHead({
+  title: '1:1 Executive Coaching & Career Strategy | Kayla Vatalaro',
+  description: '1:1 executive coaching and career strategy for founders, leaders, and ambitious professionals: career moves, pay negotiation, and leadership.',
+  path: '/work-with-me/',
+});
 </script>
 
 <style scoped>
 .hero {
-  padding-top: 120px;
-  padding-bottom: 120px;
+  padding-top: 100px;
+  padding-bottom: 24px;
 }
 
 .hero h1 {
@@ -351,8 +340,8 @@
 
 @media (max-width: 640px) {
   .hero {
-    padding-top: 80px;
-    padding-bottom: 80px;
+    padding-top: 64px;
+    padding-bottom: 8px;
   }
 
   .focus-grid {
@@ -366,5 +355,3 @@
   }
 }
 </style>
-
-

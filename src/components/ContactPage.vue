@@ -2,10 +2,9 @@
   <section class="contact section">
     <div class="container">
       <div class="contact-content">
-        <h1>Let's start with<br>what's actually going on.</h1>
+        <h1>Let's start with<br>what's going on.</h1>
         <p class="intro">
-          No intake form optimized for lead scoring. Just a conversation
-          about what you're navigating and whether working together makes sense.
+          Tell Kayla what you're working through and whether this is for you, your organization, or an event. It's a short form, not a sales funnel.
         </p>
 
         <div class="asana-embed-container">
@@ -30,9 +29,7 @@
         </div>
 
         <p class="footer-text">
-          Kayla reads every message personally and responds within 2–3 business days.
-          She works with a small number of clients at a time.
-          If this isn't the right moment, that's useful information too.
+          Every message is read personally. We will reach out to schedule a call within 3 business days where it makes sense. Kayla works with a small number of clients at a time, so if this isn't the right moment, that's useful to know too.
         </p>
       </div>
     </div>
@@ -40,6 +37,13 @@
 </template>
 
 <script setup>
+import { usePageHead } from '@/seo.js';
+
+usePageHead({
+  title: 'Request an Intro Call | Kayla Vatalaro',
+  description: 'Request an intro call with Kayla Vatalaro. Tell her what you are working on and we will reach out to schedule a call within 3 business days.',
+  path: '/contact/',
+});
 </script>
 
 <style scoped>

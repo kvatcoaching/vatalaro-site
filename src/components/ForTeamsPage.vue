@@ -2,30 +2,27 @@
   <div>
     <section class="hero section">
       <div class="container">
-        <p class="eyebrow">For Organizations & Leadership Teams</p>
-        <h1>Building organizations<br>that perform at scale.</h1>
+        <p class="eyebrow">For Organizations &amp; Leadership Teams</p>
+        <h1>Leadership team coaching<br>and people strategy<br>for growing companies.</h1>
         <p class="hero-subtext">
-         High-growth companies face a common set of organizational challenges; most are solvable with the right level of focus and rigor, especially when addressed early. Kayla works with founders and leadership teams to build the infrastructure that lets great people do their best work.
+          High-growth companies tend to hit the same organizational problems, and most are fixable with the right focus, especially when addressed early. Kayla works with founders and leadership teams to build the infrastructure that lets great people do their best work.
         </p>
+        <router-link to="/contact/" class="btn">Request an Intro Call</router-link>
       </div>
     </section>
 
     <section class="service section">
       <div class="container">
-        <h2>Leadership Team Coaching</h2>
+        <h2>Leadership team coaching</h2>
         <p>
-          The performance of a leadership team is the single largest
-          determinant of organizational output. Not strategy. Not market.
-          Not funding. How the people at the top think together, decide together,
-          and show up under pressure shapes everything downstream.
+          A leadership team's performance is one of the biggest drivers of what an organization produces, along with strategy, market, and funding. How the people at the top think together, decide together, and handle pressure shapes everything below them.
         </p>
         <p>
-          Kayla works with leadership teams on the dynamics that compound over time,
-          and that most teams never examine directly because they're too busy executing.
+          Kayla works with leadership teams on the dynamics that compound over time, which most teams never look at directly because they're busy executing.
         </p>
 
         <h3>What this looks like</h3>
-        <p>Engagements are structured around the team's specific challenges. Common focus areas include:</p>
+        <p>Engagements are built around your team's specific challenges. Common focus areas include:</p>
         <ul>
           <li>Annual and quarterly planning effectiveness</li>
           <li>Decision rights, frameworks, and operating rhythm</li>
@@ -35,33 +32,26 @@
           <li>High-potential leadership development programs</li>
         </ul>
 
-        <p>This isn't a two-day offsite and a slide deck. It's ongoing work on the way the team actually operates.</p>
+        <p>This is ongoing work on how the team operates, not a two-day offsite and a slide deck.</p>
       </div>
     </section>
 
     <section class="service section" style="background-color: var(--color-surface);">
       <div class="container">
-        <h2>CxO Advisory & Fractional Leadership</h2>
+        <h2>Fractional people leadership &amp; CxO advisory</h2>
         <p>
-          Most high-growth companies need senior people strategy expertise
-          before they're in a position to hire for it full-time.
-          The gap between "we're figuring this out ourselves" and "we have
-          a VP of People" is where the most expensive organizational mistakes happen.
+          Most high-growth companies need senior people-strategy expertise before they can hire for it full-time. The gap between "we're figuring this out ourselves" and "we have a VP of People" is where many expensive organizational mistakes happen.
         </p>
         <p>
-          Kayla works with founders and executive teams as a senior strategic
-          partner on people strategy and organizational design, bringing operator-level
-          thinking and performance science to the infrastructure decisions that
-          determine whether growth is sustainable.
+          Kayla works with founders and executive teams as a senior partner on people strategy and organizational design, bringing operator experience and performance science to the infrastructure decisions that determine whether growth lasts.
         </p>
 
-        <h3>Not Traditional HR</h3>
+        <h3>Different from traditional HR</h3>
         <p>
-          This is not standard HR support or overly prescribed “best practice” consulting. Kayla works on the real levers that shape how organizations perform; how teams are structured, how leaders operate, and how decisions actually get made in fast-moving environments.
+          This is different from standard HR support or off-the-shelf best-practice consulting. Kayla works on the levers that shape performance: how teams are structured, how leaders operate, and how decisions get made in fast-moving environments.
         </p>
-        <p>The work is smart, pragmatic, and built for what actually works — not what is done because it’s “how it’s supposed to be done.
-        </p>
-        <p>She can also partner closely with internal People teams or step in where that function is still being built.</p>
+        <p>The approach is pragmatic and built around what works, not what gets done because "that's how it's supposed to be done."</p>
+        <p>Kayla can partner with your internal People team or step in where that function is still being built.</p>
 
         <h3>Focus areas</h3>
         <ul>
@@ -69,7 +59,7 @@
           <li>Hiring strategy and talent system architecture</li>
           <li>Job leveling frameworks and compensation philosophy</li>
           <li>High-potential identification and leadership development</li>
-          <li>Performance systems that actually measure what matters</li>
+          <li>Performance systems that measure what matters</li>
           <li>Culture alignment and employee experience design during hypergrowth</li>
           <li>Social impact strategy and cross-sector partnerships</li>
         </ul>
@@ -78,29 +68,16 @@
 
     <section class="service section">
       <div class="container">
-        <h2>Bespoke Workshops</h2>
-        <p>Workshops that actually change something.</p>
+        <h2>Custom workshops</h2>
         <p>
-          Most corporate learning experiences are forgotten within two weeks.
-          Kayla's workshops are built on what the behavioral science says
-          about how adults learn and change — and what it actually takes to
-          shift the way a team operates, not just expose them to a new idea.
+          Most corporate learning is forgotten within two weeks. Kayla's workshops draw on behavioral science about how adults learn and change, and they're built to shift how a team operates, not just introduce a new idea.
         </p>
         <p>
-          Each workshop is custom-built for the organization's specific moment.
-          The content, format, and depth are designed together — not selected
-          from a menu.
+          Each workshop is designed for your organization's specific moment. Content, format, and depth are designed together, not picked from a menu.
         </p>
         <div class="workshop-image">
-          <img src="/images/kayla-speaking.png" alt="Kayla Vatalaro leading a workshop" />
+          <img src="/images/kayla-speaking.jpg" alt="Kayla Vatalaro leading a leadership workshop" loading="lazy" />
         </div>
-
-        <h3>Topic areas</h3>
-        <p>
-          Each workshop is custom-built for the organization's specific moment.
-          The content, format, and depth are designed together — not selected
-          from a menu.
-        </p>
 
         <h3>Topic areas</h3>
         <ul>
@@ -112,20 +89,18 @@
           <li>Navigating organizational complexity with clarity</li>
         </ul>
 
-        <p>Half-day, full-day, or multi-session series. In-person or remote. Built around a specific outcome, not a topic.</p>
+        <p>Half-day, full-day, or multi-session. In person or remote. Built around a specific outcome, not a topic.</p>
       </div>
     </section>
 
     <section class="cta-section section">
       <div class="container">
         <div class="cta-content">
-          <h2>Tell us what your organization is navigating.</h2>
+          <h2>Tell Kayla what your organization is working through.</h2>
           <p>
-            Every engagement starts with a conversation about the actual challenge —
-            not a capabilities pitch. If you're dealing with something real,
-            let's talk about whether and how Kayla can help.
+            Every engagement starts with a conversation about the real challenge, not a capabilities pitch. If you're dealing with something specific, let's talk about whether and how Kayla can help.
           </p>
-          <router-link to="/contact" class="btn">Start a Conversation</router-link>
+          <router-link to="/contact/" class="btn">Start a Conversation</router-link>
         </div>
       </div>
     </section>
@@ -133,12 +108,19 @@
 </template>
 
 <script setup>
+import { usePageHead } from '@/seo.js';
+
+usePageHead({
+  title: 'Leadership Team Coaching & People Strategy | Kayla Vatalaro',
+  description: 'Leadership team coaching, fractional people leadership, and custom workshops for high-growth companies, from an operator who has built people systems.',
+  path: '/organizations/',
+});
 </script>
 
 <style scoped>
 .hero {
-  padding-top: 120px;
-  padding-bottom: 120px;
+  padding-top: 100px;
+  padding-bottom: 24px;
 }
 
 .hero h1 {
@@ -217,8 +199,8 @@
 
 @media (max-width: 640px) {
   .hero {
-    padding-top: 80px;
-    padding-bottom: 80px;
+    padding-top: 64px;
+    padding-bottom: 8px;
   }
   .workshop-image img {
     width: 90%;

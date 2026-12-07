@@ -2,17 +2,14 @@
   <section class="credibility">
     <div class="container">
       <div class="credibility-image">
-        <img src="/images/nasdaq-billboard.jpg" alt="Kayla Vatalaro featured on the Nasdaq, Times Square billboard" />
+        <img src="/images/nasdaq-billboard.jpg" alt="Kayla Vatalaro featured on the Nasdaq billboard in Times Square" loading="lazy" />
         <p class="image-caption">
-          Kayla Vatalaro featured on the NASDAQ billboard, Times Square
+          Featured on the NASDAQ billboard in Times Square
         </p>
       </div>
     </div>
   </section>
 </template>
-
-<script setup>
-</script>
 
 <style scoped>
 .credibility {

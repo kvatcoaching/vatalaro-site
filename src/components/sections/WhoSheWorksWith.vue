@@ -1,51 +1,42 @@
 <template>
   <section class="who-works section">
     <div class="container">
+      <h2 class="sr-only">Who Kayla works with</h2>
       <div class="who-grid">
         <div class="who-cell">
           <div class="cell-accent"></div>
-          <h3>The people building it.</h3>
+          <h3>Founders and executives</h3>
           <div class="who-cell-body">
             <p>
-              CEOs, COOs, and CxOs navigating leadership complexity,
-              organizational scale, and the decisions that define
-              company trajectories. Particularly effective at inflection
-              points: first leadership hires, post-raise scaling, pre-IPO
-              organizational design.
+              CEOs, COOs, and other C-level leaders working through leadership decisions, scaling, and the choices that shape a company. Kayla is most useful at inflection points: first leadership hires, post-raise growth, and pre-IPO organization design.
             </p>
+            <router-link to="/work-with-me/" class="text-link">Executive support →</router-link>
           </div>
         </div>
         <div class="who-cell">
           <div class="cell-accent"></div>
-          <h3>The people ready for what's next.</h3>
+          <h3>Professionals ready for a bigger role</h3>
           <div class="who-cell-body">
             <p>
-              Ambitious mid-to-senior professionals who've hit an invisible
-              ceiling — or who simply want to accelerate. Career transitions,
-              compensation strategy, leadership identity, and the mechanics
-              of building influence in organizations designed for someone else.
+              Mid-to-senior professionals who have hit a ceiling or want to move faster. We work on career transitions, pay, leadership identity, and building influence in organizations that weren't designed with you in mind.
             </p>
+            <router-link to="/work-with-me/" class="text-link">Career strategy coaching →</router-link>
           </div>
         </div>
         <div class="who-cell">
           <div class="cell-accent"></div>
-          <h3>The teams doing the work.</h3>
+          <h3>Leadership teams and growing companies</h3>
           <div class="who-cell-body">
             <p>
-              Leadership teams, people functions, and founders building their
-              first organizational infrastructure. Advisory, fractional
-              leadership support, and bespoke workshops built around
-              performance science and real operating experience.
+              Founders and leadership teams building their first people infrastructure. Kayla offers leadership team coaching, fractional people and organizational leadership, and custom workshops.
             </p>
+            <router-link to="/organizations/" class="text-link">Advisory for organizations →</router-link>
           </div>
         </div>
       </div>
     </div>
   </section>
 </template>
-
-<script setup>
-</script>
 
 <style scoped>
 .who-grid {

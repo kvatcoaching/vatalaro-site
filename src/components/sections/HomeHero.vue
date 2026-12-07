@@ -3,26 +3,24 @@
     <div class="container">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Leadership Advisor - Researcher - Fractional Strategist</p>
-          <h1>The science of<br>high performance.<br>The experience of<br>actually building it.</h1>
+          <p class="eyebrow">For founders, executives, and ambitious professionals</p>
+          <h1>Executive coaching<br>and leadership<br>advisory.</h1>
           <p class="hero-subtext">
-            Kayla Vatalaro works with founders, executives, and high-potential professionals at the intersection of neuroscience-informed performance and real operating experience; from early-stage build to multiple IPOs and beyond.
+            Kayla Vatalaro started as a neuroscience researcher at Harvard Medical School and Boston Children's Hospital, then spent years building teams and functions at companies including Asana and The Trade Desk. She has been part of three IPOs. She uses both sides of that background to help people make better decisions about their teams, their careers, and what comes next.
           </p>
+          <p class="hero-subtext">In 2024, Kayla was named one of the Most Influential C-Suite Coaches in the USA.</p>
           <div class="hero-ctas">
-            <router-link to="/work-with-me" class="btn">Work With Me</router-link>
-            <router-link to="/about" class="link">About Kayla →</router-link>
+            <router-link to="/contact/" class="btn">Request an Intro Call</router-link>
+            <router-link to="/work-with-me/" class="link">How Kayla works with clients →</router-link>
           </div>
         </div>
         <div class="hero-visual">
-          <img src="/images/headshot.jpg" alt="Kayla Vatalaro, leadership advisor and executive coach" />
+          <img src="/images/headshot.jpg" alt="Kayla Vatalaro, executive coach and leadership advisor" fetchpriority="high" />
         </div>
       </div>
     </div>
   </section>
 </template>
-
-<script setup>
-</script>
 
 <style scoped>
 .hero {

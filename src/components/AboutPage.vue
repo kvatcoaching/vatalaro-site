@@ -1,15 +1,15 @@
 <template>
-  <div>
+  <div class="about-inverse">
     <section class="hero section">
       <div class="container">
         <div class="hero-grid">
           <div class="hero-image">
             <div class="hero-image-frame">
-              <img src="/images/KaylaonPanel.jpg" alt="Kayla Vatalaro speaking on a panel" />
+              <img src="/images/about-sunflowers.jpg" alt="Kayla Vatalaro smiling, seated in front of a field of sunflowers and wildflowers" fetchpriority="high" />
             </div>
           </div>
           <div class="hero-text">
-            <h1>Coach. Operator.<br>Perpetual student of<br>what drives performance.</h1>
+            <h1>Hi, I'm Kayla. I'm a coach, an operator, and a former neuroscience researcher.</h1>
           </div>
         </div>
       </div>
@@ -19,89 +19,67 @@
       <div class="container">
         <div class="story-content">
           <p>
-            Kayla Vatalaro has spent her career at an unusual intersection.
-            Early on, she studied human behavior and cognition as a neuroscience researcher at Harvard Medical School and Boston Children’s Hospital. Later, she became an operator; working inside startups, venture-backed companies, nonprofits, and large public organizations, building teams, designing go-to-market functions, and navigating the complexity that comes with growth. 
+            I've spent my career at an unusual intersection. I started as a neuroscience researcher at Harvard Medical School and Boston Children's Hospital, studying human behavior and cognition. Later I became an operator, working inside startups, venture-backed companies, nonprofits, and large public organizations. I built teams, designed go-to-market functions, and dealt with the complexity that comes with growth.
           </p>
-          <p>She has a track record of strengthening and scaling people systems into high-performing organizations. Her experience has been built in real environments; where not everything works the first time, and where learning quickly is part of building anything that lasts. She also continues to study neuroscience, behavioral science, and coaching methodology as a practitioner; integrating what is most useful into her work with clients.</p>
-          <p>She has worked in true 0-to-1 environments, turning new ideas into revenue; including establishing and scaling a $50M+ ARR business line within a global enterprise, and leading one of its highest-performing sales teams. Her experience spans technology, biotech, healthcare, media, finance, and social impact.</p>
+          <p>I've strengthened and scaled people systems into high-performing organizations, in environments where not everything worked the first time and learning fast was part of the job. I still study neuroscience, behavioral science, and coaching methods, and I bring in what's most useful for each client.</p>
+          <p>I've worked in true 0-to-1 environments, turning new ideas into revenue. That includes establishing and scaling a $50M+ ARR business line inside a global enterprise and leading one of its highest-performing sales teams. My work has spanned technology, biotech, healthcare, media, finance, and social impact.</p>
         </div>
       </div>
     </section>
 
     <section class="personal section">
       <div class="container">
-        <h2>The personal story</h2>
+        <h2>Why I coach</h2>
         <p>
-          Kayla is a Korean adoptee and first-generation college graduate.
-          She didn't start with an inherited network, a set of institutional
-          contacts, or the kind of informal mentorship that accelerates careers
-          invisibly. She figured it out, and spent years navigating institutions
-          designed for people who looked and sounded nothing like her.
+          I'm a Korean adoptee and a first-generation college graduate. I didn't start with an inherited network, institutional contacts, or the informal mentorship that speeds careers up without anyone noticing. I figured it out, and I spent years in institutions designed for people who didn't look or sound like me.
         </p>
         <p>
-          That experience isn't separate from her work. It's the foundation of it.
-        </p>
-        <p>
-          The strategic acuity required to navigate rooms where you're the
-          outlier — to understand the unwritten rules, to build influence
-          without defaulting to assimilation, to maintain identity while
-          operating with authority — those are learnable skills. Kayla
-          learned them the hard way. She teaches them deliberately.
+          That experience is the foundation of my work. Reading a room where you're the outlier, understanding the unwritten rules, and building influence without losing yourself are all learnable skills. I learned them the hard way, and now I teach them on purpose.
         </p>
 
-        <div class="callout">
-          <blockquote>
-            "Giving women the opportunity for choice allows them to become their full
-            and extraordinary selves, be in the driver's seat of their own lives,
-            and the power to shape the communities they're part of —
-            which creates a better future for all."
-          </blockquote>
-          <cite>— Kayla Vatalaro, Pledge 1% Women Who Lead campaign</cite>
-        </div>
+        <img src="/images/Kayla_jumping_Peru.jpg" alt="Kayla Vatalaro jumping in the air on a trip in Peru" class="speaking-image" loading="lazy" />
 
-        <img src="/images/Kayla_jumping_Peru.jpg" alt="Peru jumping" class="speaking-image" />
-       
       </div>
     </section>
 
     <section class="approach section">
       <div class="container">
-        <h2>The approach</h2>
+        <h2>How I work</h2>
         <p>
-          The through-line across Kayla’s work is integration.
+          The through-line in my work is integration.
         </p>
         <p>
-          Performance is not just strategy, and it is not just psychology. It is how people think, behave, interact, and operate within systems.
+          Performance isn't only strategy, and it isn't only psychology. It's how people think, behave, interact, and operate inside systems.
         </p>
         <p>
-          Her work brings together operating experience, performance science, and real-world application; helping clients build organizations that perform and careers that reflect what they are capable of.
+          I bring together operating experience, performance science, and practical application to help clients build organizations that perform and careers that reflect what they're capable of.
         </p>
-        <p>She works with founders and executives navigating growth and complexity, and with high-achieving professionals defining what comes next. The context changes. The rigor does not.
+        <p>I work with founders and executives managing growth and complexity, and with ambitious professionals deciding what comes next. The context changes. The rigor doesn't.
         </p>
       </div>
     </section>
 
     <section class="credentials section">
       <div class="container">
-        <p class="eyebrow">Background & Recognition</p>
+        <p class="eyebrow">Background &amp; recognition</p>
         <div class="credentials-list">
+          <p>Named one of the Most Influential C-Suite Coaches in the USA, 2024</p>
+          <hr>
           <p>Research published in peer-reviewed journals</p>
           <hr>
-          <p>Participated in three successful IPOs</p>
+          <p>Part of three successful IPOs</p>
           <hr>
           <p>Experience across early-stage startups, venture-backed firms, and multi-billion-dollar public companies</p>
           <hr>
-          <p>Stood up a $50M business line in three years with a lean team</p>
+          <p>Pledge 1% Woman of the Year, 2022</p>
           <hr>
-          <p>A Pledge 1% 2022 Woman of the Year </p>
+          <p>Featured in Forbes, Marie Claire, Business Insider, Education Magazine, The Muse, and more</p>
           <hr>
-          <p>Featured in Forbes, Marie Claire, Digiday, The Muse, & More</p>
+          <p>Integrated social impact initiatives into core business strategy</p>
           <hr>
-          <p>Experience integrating social impact initiatives into core business strategy</p>
+          <p>Founder of the nonprofit <a href="https://futureleadersmovement.org" target="_blank" rel="noopener noreferrer">FutureLeadersMovement.org</a>, which supports overlooked talent</p>
           <hr>
-          <p>Founder of the nonprofit, <a href="https://futureleadersmovement.org" target="_blank" rel="noopener noreferrer">FutureLeadersMovement.org</a>, dedicated to supporting overlooked talent</p>
-          <hr>
-          <p>Board member, nonprofit organization</p>
+          <p>Nonprofit board member</p>
         </div>
       </div>
     </section>
@@ -109,12 +87,11 @@
     <section class="cta-section section">
       <div class="container">
         <div class="cta-content">
-          <h2>Work with Kayla.</h2>
+          <h2>Work with me.</h2>
           <p class="cta-copy">
-            Advisory engagements, 1:1 coaching, organizational advisory,
-            and fractional leadership support.
+            I offer 1:1 coaching, advisory engagements, organizational advisory, and fractional leadership support. I also speak on panels, moderate them, and lead fireside chats and workshops. <router-link to="/speaking/">See speaking topics →</router-link>
           </p>
-          <router-link to="/contact" class="btn">Start a Conversation</router-link>
+          <router-link to="/contact/" class="btn">Get In Touch</router-link>
         </div>
       </div>
     </section>
@@ -122,9 +99,46 @@
 </template>
 
 <script setup>
+import { usePageHead } from '@/seo.js';
+
+usePageHead({
+  title: 'About Kayla Vatalaro | Executive Coach & Operator',
+  description: 'Kayla Vatalaro is an executive coach who combines neuroscience research from Harvard Medical School with operating experience across three IPOs.',
+  path: '/about/',
+});
 </script>
 
 <style scoped>
+/* Soft tan background (the same tan used when you hover over links and buttons).
+   Text colors are darkened here so everything stays easy to read on it. */
+.about-inverse {
+  --color-bg: #C4A898;
+  --color-surface: #BA9D8C;
+  --color-border: #A58B7B;
+  --color-text: #1A1A18;
+  --color-muted: #3A342E;
+  --color-accent: #4A3D32;
+  --color-accent-lt: #4A3D32;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.about-inverse .btn {
+  background-color: #1A1A18;
+  color: #FAFAF8;
+  border-color: #1A1A18;
+}
+
+.about-inverse .btn:hover {
+  background-color: #4A3D32;
+  border-color: #4A3D32;
+}
+
+.about-inverse a:not(.btn) {
+  color: #1A1A18;
+  text-decoration: underline;
+}
+
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);

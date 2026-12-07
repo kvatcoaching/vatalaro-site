@@ -1,62 +1,46 @@
 <template>
   <section class="bento section">
     <div class="container">
-      <p class="eyebrow">THE WORK</p>
+      <p class="eyebrow">WHAT KAYLA BRINGS</p>
+      <h2 class="sr-only">What Kayla brings to coaching and advisory work</h2>
       <div class="bento-grid">
         <div class="bento-cell">
-          <p class="cell-label">Experience</p>
-          <h3>From underperforming systems to high-performing organizations.</h3>
+          <p class="cell-label">Operating experience</p>
+          <h3>She's built the systems she advises on.</h3>
           <p>
-            Real operating experience across startups, venture-backed firms, and multi-billion-dollar public companies. Kayla has built, rebuilt, and scaled people systems into high-impact go-to-market and operating engines across product, engineering, and business teams.
+            Kayla has led talent and people functions, go-to-market teams, and social impact and ESG work, from the first hires at early-stage startups to organizations with thousands of employees. She established and scaled a $50M+ ARR business line inside a global enterprise.
           </p>
-          <p>
-            She has led functions from the ground up across talent and people, go-to-market, and social impact and ESG.
-          </p>
-          <p>This isn't advisory from the outside. It's from someone who has been in the room, making the decisions and carrying the outcomes.</p>
+          <p>When Kayla advises on hiring, structure, or pay, it comes from having made those decisions and lived with the results.</p>
         </div>
         <div class="bento-cell">
-          <p class="cell-label">Performance Science</p>
-          <h3>Grounded in science. Built for real life.</h3>
+          <p class="cell-label">Research background</p>
+          <h3>She started in a lab, not a boardroom.</h3>
           <p>
-            Before the operating work came research. Kayla spent years studying human behavior and cognition as a scientific researcher at Harvard Medical School and Boston Children's Hospital. That foundation continues to shape her work.
+            Before her operating career, Kayla was a neuroscience researcher at Harvard Medical School and Boston Children's Hospital, and her research was published in peer-reviewed journals. She still follows the science on stress, motivation, and decision-making.
           </p>
           <p>
-            She stays closely connected to emerging research across neuroscience, behavioral science, and performance; particularly in areas like stress, motivation, decision-making, and sustainable high performance.
-          </p>
-          <p>
-            What makes her work different is translation. She connects what the science actually says with what leaders are navigating right now; turning complex research into practical tools that can be applied immediately, by individuals and teams.
+            She only brings research into the room when it helps with the decision in front of you.
           </p>
         </div>
         <div class="bento-cell">
-          <p class="cell-label">Scale</p>
-          <h3>Built for the earliest days and everything that follows.</h3>
+          <p class="cell-label">Growth stages</p>
+          <h3>From the first hires to scale.</h3>
           <p>
-            Experience as an early operator, often among the first building critical functions from the ground up. Partnering with leadership teams at inflection points; first hires, post-raise growth, and moments where structure starts to matter.
-          </p>
-          <p>
-            Kayla has navigated the complexity that comes with rapid scale, from small teams to thousands. She understands which structural decisions actually unlock performance, and which ones add noise without impact.
+            Kayla is most useful when structure starts to matter: a first leadership hire, the months after a raise, or the run-up to an IPO. She has worked through growth from a handful of people to thousands, so she knows which structural decisions help and which only add process.
           </p>
         </div>
         <div class="bento-cell">
-          <p class="cell-label">Career Strategy</p>
-          <h3>Helping exceptional people move into what's next.</h3>
+          <p class="cell-label">Career strategy</p>
+          <h3>For people ready for a bigger role.</h3>
           <p>
-            A significant part of Kayla's work is with high-achieving professionals whose capabilities have outpaced their current recognition. This is strategic, not inspirational.
+            Many of Kayla's clients are strong performers whose roles haven't caught up with what they do. She works with them on where they want to go, how they're positioned, and the specific conversations and moves that get them there, including negotiating pay.
           </p>
-          <p>
-            The work focuses on clarity, positioning, and execution; defining the right next chapter, navigating complex environments, and making moves that compound over time.
-          </p>
-          <p>
-            Clients leave with stronger positioning, expanded influence, and a clearer path forward; often stepping into larger roles, significantly increasing compensation, and operating with greater confidence and authority.
-          </p>
+          <router-link to="/work-with-me/" class="text-link">See how coaching works →</router-link>
         </div>
       </div>
     </div>
   </section>
 </template>
-
-<script setup>
-</script>
 
 <style scoped>
 .bento-grid {

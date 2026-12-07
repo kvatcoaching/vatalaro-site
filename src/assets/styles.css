@@ -194,3 +194,62 @@ a:hover {
     text-align: center;
   }
 }
+/* Added for accessibility and SEO: headings that screen readers and search
+   engines can see but that don't change the visual design. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Small note under call-to-action buttons */
+.cta-note {
+  font-size: 14px;
+  opacity: 0.8;
+  margin: 14px 0 0 0;
+}
+
+/* In-text link with an arrow, e.g. "See how coaching works →" */
+.text-link {
+  display: inline-block;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+/* Space between a hero paragraph and the button that follows it */
+.hero-subtext + .btn {
+  margin-top: 24px;
+}
+
+/* Keeps the small reply-time note small inside the dark/colored call-to-action sections too */
+.cta-section .cta-content p.cta-note {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 14px;
+  text-align: center;
+}
+
+/* Justified body text on larger screens only (narrow phone columns look uneven when justified) */
+@media (min-width: 769px) {
+  .bento-cell p,
+  .who-cell-body p,
+  .approach-right p,
+  .strategic-text p,
+  .story-content p,
+  .personal p,
+  .approach p,
+  .work-is p,
+  .science p,
+  .high-achieving p,
+  .service p {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: none;
+  }
+}

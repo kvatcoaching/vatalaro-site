@@ -3,44 +3,23 @@
     <div class="container">
       <div class="approach-grid">
         <div class="approach-left">
-          <h2>Performance science<br>isn't a framework.<br>It's a lens.</h2>
+          <h2>Research,<br>used where<br>it helps.</h2>
         </div>
         <div class="approach-right">
           <p>
-            Most leadership work starts with a model and fits people into it.
-            This is the opposite.
+            Most leadership coaching starts with a model and fits people into it. Kayla starts with what's going on for you, and brings in research when it's useful.
           </p>
           <p>
-            Kayla's work is built on a simple premise: human behavior is
-            largely predictable, and that predictability is useful. Neuroscience
-            and behavioral science have produced decades of rigorous research
-            on how people make decisions, what actually drives performance,
-            how habits form and break, and what separates leaders who scale
-            from those who plateau.
+            Behavioral science and neuroscience have decades of findings on how people make decisions under pressure, how motivation drops and recovers, and how habits form and break. Very little of it reaches the rooms where leadership decisions get made. Kayla translates it into things you can try this week, without a PhD or a six-month rollout.
           </p>
           <p>
-            The problem is almost none of it makes it into the room where
-            decisions actually get made.
-          </p>
-          <p>
-            Kayla's role is to close that gap: translating research findings
-            into practical, immediate tools that leaders can apply without
-            a PhD or a six-month implementation timeline.
-          </p>
-          <p>
-            She has been studying this material for over fifteen years.
-            She has also been building organizations, managing people through
-            uncertainty, and navigating complex dynamics for just as long.
-            Both matter. Neither alone is sufficient.
+            Kayla has studied this material for over fifteen years, and has spent about as long building organizations and managing people through uncertainty. Her clients get both.
           </p>
         </div>
       </div>
     </div>
   </section>
 </template>
-
-<script setup>
-</script>
 
 <style scoped>
 .approach-grid {

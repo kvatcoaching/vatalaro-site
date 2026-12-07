@@ -1,15 +1,21 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>Redirecting...</title>
-  <script>
-    // Parses the current URL to get the path and redirects to the index.html with the path as a query string
-    var path = window.location.pathname;
-    document.location.href = '/index.html?path=' + path;
-  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Page not found | Vatalaro Coaching</title>
+  <style>
+    body { font-family: 'DM Sans', Arial, sans-serif; background: #FAFAF8; color: #1A1A18;
+           display: flex; min-height: 100vh; align-items: center; justify-content: center; margin: 0; text-align: center; }
+    a { color: #7C6B5A; }
+    h1 { font-family: Georgia, serif; font-weight: 400; }
+  </style>
 </head>
 <body>
-  Redirecting...
+  <main>
+    <h1>That page doesn't exist.</h1>
+    <p><a href="/">Go to the homepage</a> or <a href="/contact/">request an intro call</a>.</p>
+  </main>
 </body>
 </html>

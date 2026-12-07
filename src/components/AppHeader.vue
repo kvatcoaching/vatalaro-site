@@ -6,12 +6,13 @@
           <router-link to="/">Vatalaro Coaching</router-link>
         </div>
         <nav class="nav-desktop">
-          <router-link to="/about" class="nav-link">About</router-link>
-          <router-link to="/work-with-me" class="nav-link">Work With Me</router-link>
-          <router-link to="/organizations" class="nav-link">Organizations</router-link>
+                    <router-link to="/work-with-me/" class="nav-link">1:1 Coaching</router-link>
+          <router-link to="/organizations/" class="nav-link">Organizations</router-link>
+          <router-link to="/speaking/" class="nav-link">Speaking</router-link>
+          <router-link to="/about/" class="nav-link">About</router-link>
         </nav>
         <div class="cta">
-          <a href="https://vatalarocoaching.com/contact" class="btn btn-outline">Get In Touch</a>
+          <router-link to="/contact/" class="btn btn-outline">Get In Touch</router-link>
         </div>
         <button class="hamburger" @click="toggleMenu" v-if="isMobile">
           <span></span>
@@ -22,11 +23,11 @@
     </div>
     <div class="mobile-menu" v-show="menuOpen" v-if="isMobile">
       <div class="mobile-menu-content">
-        <router-link to="/about" class="mobile-link" @click="closeMenu">About</router-link>
-        <router-link to="/work-with-me" class="mobile-link" @click="closeMenu">Work With Me</router-link>
-        <router-link to="/organizations" class="mobile-link" @click="closeMenu">Organizations</router-link>
-        <router-link to="/contact" class="mobile-link" @click="closeMenu">Contact</router-link>
-        <router-link to="/work-with-me" class="btn mobile-cta" @click="closeMenu">Work With Me</router-link>
+                <router-link to="/work-with-me/" class="mobile-link" @click="closeMenu">1:1 Coaching</router-link>
+        <router-link to="/organizations/" class="mobile-link" @click="closeMenu">Organizations</router-link>
+        <router-link to="/speaking/" class="mobile-link" @click="closeMenu">Speaking</router-link>
+        <router-link to="/about/" class="mobile-link" @click="closeMenu">About</router-link>
+        <router-link to="/contact/" class="btn mobile-cta" @click="closeMenu">Get In Touch</router-link>
       </div>
     </div>
   </header>
