@@ -15,35 +15,55 @@
       </div>
     </section>
 
-    <section class="story section">
-      <div class="container">
-        <div class="story-content">
-          <p>
-            I've spent my career at an unusual intersection. I started as a neuroscience researcher at Harvard Medical School and Boston Children's Hospital, studying human behavior and cognition. Later I became an operator, working inside startups, venture-backed companies, nonprofits, and large public organizations. I built teams, designed go-to-market functions, and dealt with the complexity that comes with growth.
-          </p>
-          <p>I've strengthened and scaled people systems into high-performing organizations, in environments where not everything worked the first time and learning fast was part of the job. I still study neuroscience, behavioral science, and coaching methods, and I bring in what's most useful for each client.</p>
-          <p>I've worked in true 0-to-1 environments, turning new ideas into revenue. That includes establishing and scaling a $50M+ ARR business line inside a global enterprise and leading one of its highest-performing sales teams. My work has spanned technology, biotech, healthcare, media, finance, and social impact.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="personal section">
-      <div class="container">
+    <section class="about-block about-band section">
+      <div class="container about-col">
         <h2>Why I coach</h2>
         <p>
-          I'm a Korean adoptee and a first-generation college graduate. I didn't start with an inherited network, institutional contacts, or the informal mentorship that speeds careers up without anyone noticing. I figured it out, and I spent years in institutions designed for people who didn't look or sound like me.
+          I'm a Korean adoptee and a first-generation college graduate. I didn't start with an inherited network, institutional contacts, or the informal mentorship that speeds careers up without anyone noticing. I figured it out, and I spent years in institutions designed for people who didn't look or sound like me. The pattern repeated in places such as a proprietary trading office, where I was one of three women.
         </p>
         <p>
           That experience is the foundation of my work. Reading a room where you're the outlier, understanding the unwritten rules, and building influence without losing yourself are all learnable skills. I learned them the hard way, and now I teach them on purpose.
         </p>
-
         <img src="/images/Kayla_jumping_Peru.jpg" alt="Kayla Vatalaro jumping in the air on a trip in Peru" class="speaking-image" loading="lazy" />
-
       </div>
     </section>
 
-    <section class="approach section">
-      <div class="container">
+    <section class="about-block section">
+      <div class="container about-col">
+        <h2>How I got here</h2>
+        <p>
+          I entered scientific research while still a teenager, working under my principal investigator, a geneticist who had identified the gene behind Duchenne muscular dystrophy. During those early years, I also worked under a leader in biomedical informatics whose research used data to understand diseases such as autism.
+        </p>
+        <p>
+          I then completed a clinical diagnostics rotation at Boston Children's Hospital and worked with a neuroscientist who studied children raised in orphanages in Eastern Europe. His research connected early touch to healthy development, and he became an advocate for those children. Upon completing my degree, I published two molecular genetics papers on autism, in two leading scientific journals.
+        </p>
+        <p>
+          What I couldn't stop thinking about was the layer above the science: how people think, and how cultures shape what they can do. That took me into business, where I was often the outlier. I led the top-performing sales teams quarter after quarter. And at Asana, I took over a struggling nonprofit program and rebuilt it as an impact-first team that combined philanthropy, employee engagement, and sales. Revenue grew more than 263% in about 18 months. It proved something that I felt for a long time: social impact can drive great business.
+        </p>
+      </div>
+    </section>
+
+    <section class="about-block about-band section">
+      <div class="container about-col">
+        <h2>What I care about</h2>
+        <p>Several concerns run through my work, whatever my title has been at the time.</p>
+        <ul class="care-list">
+          <li><strong>How people think.</strong> I am fascinated by how people think and how cultures form, whether in a team, a company, or a field.</li>
+          <li><strong>Access to opportunity.</strong> Talent is found everywhere, but access is not. I care about who is given a seat at the table and how that circle can widen.</li>
+          <li><strong>Business as a force for good.</strong> I have seen social impact strengthen a business rather than compete with it.</li>
+          <li><strong>Children who are overlooked.</strong> My earliest work was in autism research and alongside a scientist who made the case for children who had been overlooked.</li>
+          <li><strong>Mental health and sustainable performance.</strong> People should be able to do well without burning out.</li>
+          <li><strong>First-generation and underrepresented talent.</strong> Reading a room as the outlier is a learnable skill, and no one should have to learn it alone.</li>
+        </ul>
+        <p>
+          That last concern is why I founded FutureLeadersMovement.org, a nonprofit that helps overlooked talent accelerate their careers.
+        </p>
+        <a href="https://futureleadersmovement.org" target="_blank" rel="noopener noreferrer" class="btn">Visit FutureLeadersMovement.org →</a>
+      </div>
+    </section>
+
+    <section class="about-block section">
+      <div class="container about-col">
         <h2>How I work</h2>
         <p>
           The through-line in my work is integration.
@@ -52,20 +72,20 @@
           Performance isn't only strategy, and it isn't only psychology. It's how people think, behave, interact, and operate inside systems.
         </p>
         <p>
-          I bring together operating experience, performance science, and practical application to help clients build organizations that perform and careers that reflect what they're capable of.
+          I bring together operating experience, performance science, and practical application to help clients build organizations that perform and careers that reflect what they're capable of. I still study neuroscience, behavioral science, and coaching methods, and I bring in what's most useful for each client.
         </p>
         <p>I work with founders and executives managing growth and complexity, and with ambitious professionals deciding what comes next. The context changes. The rigor doesn't.
         </p>
       </div>
     </section>
 
-    <section class="credentials section">
-      <div class="container">
+    <section class="credentials about-block about-band section">
+      <div class="container about-col">
         <p class="eyebrow">Background &amp; recognition</p>
         <div class="credentials-list">
           <p>Named one of the Most Influential C-Suite Coaches in the USA, 2024</p>
           <hr>
-          <p>Research published in peer-reviewed journals</p>
+          <p>Published two molecular genetics papers on autism in leading scientific journals</p>
           <hr>
           <p>Part of three successful IPOs</p>
           <hr>
@@ -77,7 +97,7 @@
           <hr>
           <p>Integrated social impact initiatives into core business strategy</p>
           <hr>
-          <p>Founder of the nonprofit <a href="https://futureleadersmovement.org" target="_blank" rel="noopener noreferrer">FutureLeadersMovement.org</a>, which supports overlooked talent</p>
+          <p>Founder of the nonprofit <a href="https://futureleadersmovement.org" target="_blank" rel="noopener noreferrer">FutureLeadersMovement.org</a>, which helps overlooked talent accelerate their careers</p>
           <hr>
           <p>Nonprofit board member</p>
         </div>
@@ -121,6 +141,10 @@ usePageHead({
   --color-accent-lt: #4A3D32;
   background-color: var(--color-bg);
   color: var(--color-text);
+}
+
+.about-band {
+  background-color: #CFB9AB;
 }
 
 .about-inverse .btn {
@@ -168,28 +192,6 @@ usePageHead({
   border-radius: 24px;
 }
 
-.story-content {
-  max-width: 720px;
-  margin: 0 auto;
-}
-
-.story-content p {
-  margin-bottom: 1.5rem;
-}
-
-.personal h2 {
-  margin-bottom: 2rem;
-}
-
-.personal {
-  max-width: 720px;
-  margin: 0 auto;
-}
-
-.personal p {
-  margin-bottom: 1.5rem;
-}
-
 .speaking-image {
   display: block;
   width: 75%;
@@ -203,14 +205,6 @@ usePageHead({
   font-size: var(--text-sm);
   color: var(--color-muted);
   text-align: center;
-}
-
-.approach h2 {
-  margin-bottom: 2rem;
-}
-
-.approach p {
-  margin-bottom: 1.5rem;
 }
 
 .credentials .eyebrow {
@@ -277,5 +271,59 @@ usePageHead({
   .speaking-image {
     max-width: 100%;
   }
+}
+
+/* One consistent text column and rhythm for every section below the hero */
+.about-col {
+  max-width: 760px;
+}
+
+.about-block {
+  padding: 40px 0;
+}
+
+.about-block h2 {
+  margin-bottom: 1.1rem;
+}
+
+.about-block p {
+  margin-bottom: 1.25rem;
+}
+
+.about-block > .container > :last-child {
+  margin-bottom: 0;
+}
+
+.care-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+}
+
+.care-list li {
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+.about-block .btn {
+  margin-top: 0.5rem;
+}
+
+.speaking-image {
+  margin: 1.75rem auto 0;
+}
+
+@media (max-width: 640px) {
+  .about-block {
+    padding: 28px 0;
+  }
+}
+
+.about-inverse .hero {
+  padding-bottom: 32px;
+}
+
+.about-inverse .cta-section {
+  padding: 48px 0 64px;
 }
 </style>

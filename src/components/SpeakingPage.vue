@@ -2,12 +2,19 @@
   <div>
     <section class="hero section">
       <div class="container">
-        <p class="eyebrow">Speaking &amp; Moderation</p>
-        <h1>Speaker and panel moderator<br>for your next event.</h1>
-        <p class="hero-subtext">
-          Kayla is available for panels, moderation, fireside chats, and workshops. She draws on lived experience and years of operating experience, and tailors each session to your audience.
-        </p>
-        <router-link to="/contact/" class="btn">Inquire About Speaking</router-link>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Speaking &amp; Moderation</p>
+            <h1>Speaker and panel moderator for your next event.</h1>
+            <p class="hero-subtext">
+              Kayla is available for panels, moderation, fireside chats, and workshops. She draws on lived experience and years of operating experience, and tailors each session to your audience.
+            </p>
+            <router-link to="/contact/" class="btn">Inquire About Speaking</router-link>
+          </div>
+          <div class="hero-visual">
+            <img src="/images/KaylaonPanel.jpg" alt="Kayla Vatalaro speaking on a panel" fetchpriority="high" />
+          </div>
+        </div>
       </div>
     </section>
 
@@ -31,9 +38,6 @@
           <li><strong>Building organizations.</strong> People systems, hiring, and growth from the first hires to scale.</li>
         </ul>
         <p>Have a different topic in mind? Tell Kayla about it. She's happy to talk through whether she's the right person for it.</p>
-        <div class="workshop-image">
-          <img src="/images/KaylaonPanel.jpg" alt="Kayla Vatalaro speaking on a panel" loading="lazy" />
-        </div>
       </div>
     </section>
 
@@ -151,6 +155,28 @@ usePageHead({
   }
   .workshop-image img {
     width: 90%;
+  }
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.hero-visual img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
   }
 }
 </style>

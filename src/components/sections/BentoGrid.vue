@@ -16,7 +16,7 @@
           <p class="cell-label">Research background</p>
           <h3>She started in a lab, not a boardroom.</h3>
           <p>
-            Before her operating career, Kayla was a neuroscience researcher at Harvard Medical School and Boston Children's Hospital, and her research was published in peer-reviewed journals. She still follows the science on stress, motivation, and decision-making.
+            Before her operating career, Kayla was a neuroscience researcher at Harvard Medical School and Boston Children's Hospital, and her molecular genetics research on autism was published in two leading scientific journals. She still follows the science on stress, motivation, and decision-making.
           </p>
           <p>
             She only brings research into the room when it helps with the decision in front of you.

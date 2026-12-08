@@ -43,7 +43,8 @@ usePageHead({
         "Organizational design",
         "Neuroscience-informed performance",
         "First-generation professionals",
-        "Investing"
+        "Investing",
+        "Autism research"
       ],
       "sameAs": [
         "https://www.joinleland.com/coach/kayla-v"
