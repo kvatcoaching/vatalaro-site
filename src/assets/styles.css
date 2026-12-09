@@ -235,21 +235,37 @@ a:hover {
   text-align: center;
 }
 
-/* Justified body text on larger screens only (narrow phone columns look uneven when justified) */
+/* Justified body text on larger screens only (narrow phone columns look uneven when justified).
+   Covers every left-aligned paragraph and list item; centered call-to-action text is left centered. */
 @media (min-width: 769px) {
+  .hero-subtext,
   .bento-cell p,
   .who-cell-body p,
   .approach-right p,
   .strategic-text p,
+  .strategic-item,
+  .strategic-item p,
   .story-content p,
   .personal p,
   .approach p,
   .work-is p,
   .science p,
   .high-achieving p,
-  .service p {
-    text-align: justify;
+  .service p,
+  .service li,
+  .about-col p,
+  .care-list li,
+  .credentials-list p,
+  .focus-column li,
+  .contact-content .intro,
+  .contact-content .footer-text {
+    text-align: justify !important;
     text-justify: inter-word;
     hyphens: none;
+  }
+
+  .cta-content p,
+  .cta-content .cta-copy {
+    text-align: center !important;
   }
 }
