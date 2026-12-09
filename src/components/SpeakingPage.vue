@@ -7,7 +7,7 @@
             <p class="eyebrow">Speaking &amp; Moderation</p>
             <h1>Speaker and panel moderator for your next event.</h1>
             <p class="hero-subtext">
-              Kayla is available for panels, moderation, fireside chats, and workshops. She draws on lived experience and years of operating experience, and tailors each session to your audience.
+              Kayla is available for panels, moderation, and fireside chats. She draws on lived experience and years of operating experience, and tailors each session to your audience.
             </p>
             <router-link to="/contact/" class="btn">Inquire About Speaking</router-link>
           </div>
@@ -25,11 +25,11 @@
           <li><strong>Panels.</strong> Joining as a panelist on topics where Kayla has lived or operating experience.</li>
           <li><strong>Moderation.</strong> Hosting and guiding panel conversations.</li>
           <li><strong>Fireside chats.</strong> One-on-one conversations in front of an audience.</li>
-          <li><strong>Workshops.</strong> Interactive sessions built around a specific outcome for your group.</li>
         </ul>
 
         <h2>Topics Kayla speaks on</h2>
         <ul>
+          <li><strong>The changing world of work.</strong> How a shifting work landscape, including entry-level jobs, affects young people and what they can do about it.</li>
           <li><strong>First-generation experience.</strong> Building a career without an inherited network or a roadmap, and what helps.</li>
           <li><strong>Leadership.</strong> Stepping into leadership, leading teams, and making decisions under pressure.</li>
           <li><strong>Investing.</strong> Perspectives from her work as an investor and advisor.</li>
@@ -63,7 +63,7 @@ import { usePageHead } from '@/seo.js';
 
 usePageHead({
   title: 'Panel Speaker & Moderator | Kayla Vatalaro',
-  description: 'Book Kayla Vatalaro for panels, moderation, fireside chats, and workshops on first-generation careers, leadership, investing, and career strategy.',
+  description: 'Book Kayla Vatalaro for panels, moderation, and fireside chats on first-generation careers, leadership, investing, and career strategy.',
   path: '/speaking/',
 });
 </script>

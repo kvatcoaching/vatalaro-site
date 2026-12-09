@@ -3,11 +3,14 @@
     <section class="hero section">
       <div class="container">
         <p class="eyebrow">For Organizations &amp; Leadership Teams</p>
-        <h1>Leadership team coaching<br>and people strategy<br>for growing companies.</h1>
+        <h1>Talent and leadership advisory<br>for companies deciding<br>how to grow.</h1>
         <p class="hero-subtext">
-          High-growth companies tend to hit the same organizational problems, and most are fixable with the right focus, especially when addressed early. Kayla works with founders and leadership teams to build the infrastructure that lets great people do their best work.
+          The right decision at the wrong time is still the wrong decision: a leadership hire that comes a year late, a structure built for fifty people and kept at five hundred, a role filled when the company needed a different kind of scaling.
         </p>
-        <router-link to="/contact/" class="btn">Request an Intro Call</router-link>
+        <p class="hero-subtext hero-second">
+          Kayla has made these calls as a talent leader and a go-to-market executive, most often in companies of 100 to 2,000 people, including many first hires and the executive team through multiple IPOs. She advises founders, leadership teams, and the venture firms that back them on growing smart, not just fast: when to hire, when to scale in other ways, and how to get each decision right at the right time.
+        </p>
+        <router-link to="/contact/" class="btn hero-btn">Request an Intro Call</router-link>
       </div>
     </section>
 
@@ -38,7 +41,10 @@
 
     <section class="service section" style="background-color: var(--color-surface);">
       <div class="container">
-        <h2>Fractional people leadership &amp; CxO advisory</h2>
+        <h2>Advisory &amp; fractional people leadership</h2>
+        <p>
+          Kayla has hired people who didn't look like game changers on paper or in an interview, then coached them into becoming ones. She brings that same eye for potential, and for what it takes to develop it, to hiring strategy, leveling, and leadership development.
+        </p>
         <p>
           Most high-growth companies need senior people-strategy expertise before they can hire for it full-time. The gap between "we're figuring this out ourselves" and "we have a VP of People" is where many expensive organizational mistakes happen.
         </p>
@@ -63,6 +69,24 @@
           <li>Culture alignment and employee experience design during hypergrowth</li>
           <li>Social impact strategy and cross-sector partnerships</li>
         </ul>
+      </div>
+    </section>
+
+    <section class="service section">
+      <div class="container">
+        <h2>Partnering with venture firms</h2>
+        <p>
+          Not every portfolio company wants to grow fast. Many want to grow smart. Kayla works with venture firms and their companies on the talent decisions behind that: when to hire, when to scale in other ways, and how to build people systems that fit the company's pace.
+        </p>
+      </div>
+    </section>
+
+    <section class="service section" style="background-color: var(--color-surface);">
+      <div class="container">
+        <h2>Talent and performance in an AI-enabled workplace</h2>
+        <p>
+          Kayla has used AI agents to source candidates and to automate customized performance tools, and she helps leadership teams adapt how they hire, develop, and work as AI changes the workplace.
+        </p>
       </div>
     </section>
 
@@ -111,8 +135,8 @@
 import { usePageHead } from '@/seo.js';
 
 usePageHead({
-  title: 'Leadership Team Coaching & People Strategy | Kayla Vatalaro',
-  description: 'Leadership team coaching, fractional people leadership, and custom workshops for high-growth companies, from an operator who has built people systems.',
+  title: 'Talent & Leadership Advisory for Companies | Kayla Vatalaro',
+  description: 'Leadership team coaching, fractional people leadership, and talent advice for founders and venture firms, from an operator with experience through multiple IPOs.',
   path: '/organizations/',
 });
 </script>
@@ -125,6 +149,14 @@ usePageHead({
 
 .hero h1 {
   margin-bottom: 1.5rem;
+}
+
+.hero-btn {
+  margin-top: 24px;
+}
+
+.hero-second {
+  margin-top: 1.25rem;
 }
 
 .hero-subtext {

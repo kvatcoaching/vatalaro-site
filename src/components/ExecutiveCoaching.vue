@@ -3,7 +3,7 @@
     <section class="hero section">
       <div class="container">
         <p class="eyebrow">1:1 Coaching &amp; Strategic Advisory</p>
-        <h1>1:1 executive coaching<br>and career strategy,<br>built around you.</h1>
+        <h1>1:1 advisory and coaching,<br>built around you.</h1>
         <p class="hero-subtext">
           Kayla works with a small number of clients at a time. There's no program with modules. It's a working relationship that mixes coaching, mentorship, and strategic advice, depending on what the moment calls for.
         </p>
@@ -98,7 +98,7 @@
               <li>Career acceleration and strategic transitions</li>
               <li>Stepping into or expanding leadership roles</li>
               <li>Decision-making under pressure and ambiguity</li>
-              <li>Navigating complex organizational politics</li>
+              <li>Navigating politics and complexity without losing sight of yourself</li>
             </ul>
           </div>
           <div class="focus-column">
@@ -131,7 +131,7 @@
       <div class="container">
         <div class="high-achieving-grid">
           <div class="high-achieving-image">
-            <img src="/images/EditorialShoot.JPG" alt="Kayla Vatalaro, executive coach" loading="lazy" />
+            <img src="/images/EditorialShoot.JPG" alt="Kayla Vatalaro, leadership advisor" loading="lazy" />
           </div>
           <div>
             <h2>If you've been building<br>without a map, this is for you.</h2>
@@ -142,7 +142,7 @@
               Kayla spent a decade learning to navigate those same rooms. She knows what it costs, and she knows what changes when someone finally hands you the map.
             </p>
             <p>
-              The work is precise, strategic, and focused on results.
+              The work is precise, strategic, and focused on results, including how to move through politics and complexity at any level without losing sight of yourself.
             </p>
 
             <div class="callout">
@@ -175,8 +175,8 @@
 import { usePageHead } from '@/seo.js';
 
 usePageHead({
-  title: '1:1 Executive Coaching & Career Strategy | Kayla Vatalaro',
-  description: '1:1 executive coaching and career strategy for founders, leaders, and ambitious professionals: career moves, pay negotiation, and leadership.',
+  title: '1:1 Advisory & Coaching | Kayla Vatalaro',
+  description: '1:1 advisory and coaching for founders, leaders, and rising professionals at every level: career moves, pay negotiation, and leadership.',
   path: '/work-with-me/',
 });
 </script>

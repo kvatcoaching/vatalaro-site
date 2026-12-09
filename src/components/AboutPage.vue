@@ -9,7 +9,7 @@
             </div>
           </div>
           <div class="hero-text">
-            <h1>Hi, I'm Kayla. I'm a coach, an operator, and a former neuroscience researcher.</h1>
+            <h1>Hi, I'm Kayla. I'm a coach, an operator, and a researcher.</h1>
           </div>
         </div>
       </div>
@@ -87,7 +87,9 @@
           <hr>
           <p>Published two molecular genetics papers on autism in leading scientific journals</p>
           <hr>
-          <p>Part of three successful IPOs</p>
+          <p>Part of the executive team that led multiple IPOs</p>
+          <hr>
+          <p>Former talent and go-to-market executive at software companies including Asana and The Trade Desk, and talent partner to venture firms</p>
           <hr>
           <p>Experience across early-stage startups, venture-backed firms, and multi-billion-dollar public companies</p>
           <hr>
@@ -109,7 +111,7 @@
         <div class="cta-content">
           <h2>Work with me.</h2>
           <p class="cta-copy">
-            I offer 1:1 coaching, advisory engagements, organizational advisory, and fractional leadership support. I also speak on panels, moderate them, and lead fireside chats and workshops. <router-link to="/speaking/">See speaking topics →</router-link>
+            I offer 1:1 coaching, advisory engagements, organizational advisory, and fractional leadership support. I also speak on panels, moderate them, and lead fireside chats. <router-link to="/speaking/">See speaking topics →</router-link>
           </p>
           <router-link to="/contact/" class="btn">Get In Touch</router-link>
         </div>
@@ -122,8 +124,8 @@
 import { usePageHead } from '@/seo.js';
 
 usePageHead({
-  title: 'About Kayla Vatalaro | Executive Coach & Operator',
-  description: 'Kayla Vatalaro is an executive coach who combines neuroscience research from Harvard Medical School with operating experience across three IPOs.',
+  title: 'About Kayla Vatalaro | Leadership Advisor & Operator',
+  description: 'Kayla Vatalaro is a leadership advisor who combines neuroscience research from Harvard Medical School with talent and go-to-market experience through multiple IPOs.',
   path: '/about/',
 });
 </script>

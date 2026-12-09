@@ -21,8 +21,8 @@ import HomepageCTA from '@/components/sections/HomepageCTA.vue';
 import { usePageHead } from '@/seo.js';
 
 usePageHead({
-  title: 'Kayla Vatalaro | Executive Coach & Leadership Advisor',
-  description: 'Executive coaching and leadership advisory for founders, executives, and ambitious professionals, from a former Asana executive and neuroscience researcher.',
+  title: 'Kayla Vatalaro | Leadership & Talent Advisor',
+  description: 'Leadership and talent advisory for founders, leaders, and rising professionals, from a former Asana and The Trade Desk executive and neuroscience researcher.',
   path: '/',
   jsonLd: {
   "@context": "https://schema.org",
@@ -31,12 +31,14 @@ usePageHead({
       "@type": "Person",
       "@id": "https://vatalarocoaching.com/#kayla",
       "name": "Kayla Vatalaro",
-      "jobTitle": "Executive Coach and Leadership Advisor",
+      "jobTitle": "Leadership Advisor and Talent Strategist",
       "award": "Named one of the Most Influential C-Suite Coaches in the USA, 2024",
       "url": "https://vatalarocoaching.com/",
       "image": "https://vatalarocoaching.com/images/headshot.jpg",
       "knowsAbout": [
         "Executive coaching",
+        "Talent strategy",
+        "Venture portfolio talent advisory",
         "Leadership development",
         "Career strategy",
         "Compensation negotiation",
@@ -56,11 +58,12 @@ usePageHead({
       "name": "Vatalaro Coaching",
       "url": "https://vatalarocoaching.com/",
       "image": "https://vatalarocoaching.com/images/headshot.jpg",
-      "description": "Executive coaching, career strategy, leadership team coaching, and fractional people leadership.",
+      "description": "Leadership and talent advisory, 1:1 coaching, leadership team coaching, and fractional people leadership.",
       "founder": {
         "@id": "https://vatalarocoaching.com/#kayla"
       },
       "serviceType": [
+        "Leadership and talent advisory",
         "Executive coaching",
         "Career strategy coaching",
         "Leadership team coaching",

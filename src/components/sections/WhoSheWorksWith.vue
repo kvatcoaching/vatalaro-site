@@ -10,7 +10,7 @@
             <p>
               CEOs, COOs, and other C-level leaders working through leadership decisions, scaling, and the choices that shape a company. Kayla is most useful at inflection points: first leadership hires, post-raise growth, and pre-IPO organization design.
             </p>
-            <router-link to="/work-with-me/" class="text-link">Executive support →</router-link>
+            <router-link to="/work-with-me/" class="text-link">1:1 advising →</router-link>
           </div>
         </div>
         <div class="who-cell">
@@ -25,7 +25,7 @@
         </div>
         <div class="who-cell">
           <div class="cell-accent"></div>
-          <h3>Leadership teams and growing companies</h3>
+          <h3>Leadership teams, growing companies, and venture firms</h3>
           <div class="who-cell-body">
             <p>
               Founders and leadership teams building their first people infrastructure. Kayla offers leadership team coaching, fractional people and organizational leadership, and custom workshops.
